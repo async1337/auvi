@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Your Name, portfolio</title>
+<meta name="claude:search" content="The personal portfolio website of Auvinno Laheri. It has a welcome message, work in sports, programming and ethical hacking, an about section and contact links. Large type on a clean, colorful layout.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--ink:#000;--soft:#333;--accent:#c8001a;--on:#fff;--line:#ddd;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#000;--ink:#fff;--soft:#ddd;--accent:#ff4d5a;--on:#000;--line:#333;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#000;--ink:#fff;--soft:#ddd;--accent:#ff4d5a;--on:#000;--line:#333;color-scheme:dark}
+*{box-sizing:inherit;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font:1.05rem/1.6 "Bricolage Grotesque",system-ui,sans-serif}
+.wrap{max-width:60rem;margin:auto;padding:0 1.25rem}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem;padding:1.25rem 0}
+nav strong{margin-right:auto}
+header{padding:5rem 0 4rem}
+h1{font-size:clamp(2rem,5.5vw,3.5rem);line-height:1.15;letter-spacing:-.02em;max-width:22ch;margin-bottom:1.5rem}
+header p{color:var(--soft);max-width:34rem;margin:1.5rem 0}
+.btn{display:inline-block;background:var(--accent);color:var(--on);padding:.75rem 1.25rem;text-decoration:none;border-radius:.4rem}
+h2{font-size:2rem;margin-bottom:1rem}
+section{padding:3rem 0}
+.project{display:grid;grid-template-columns:1fr 2fr;gap:.5rem 2rem;padding:2rem 0;border-top:1px solid var(--line)}
+.project p{color:var(--soft)}
+@media(max-width:36rem){.project{grid-template-columns:1fr}}
+footer{background:var(--accent);color:var(--on);padding:4rem 0;margin-top:3rem}
+footer a{color:var(--on);margin-right:1.5rem}
+footer a:focus-visible{outline-color:var(--on)}
+:root{--glass:rgba(255,255,255,.4);--edge:rgba(255,255,255,.75)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--glass:rgba(255,255,255,.07);--edge:rgba(255,255,255,.18)}}
+:root[data-theme="dark"]{--glass:rgba(255,255,255,.07);--edge:rgba(255,255,255,.18)}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(circle at 15% 20%,rgba(220,0,30,.55),transparent 38%),radial-gradient(circle at 85% 35%,rgba(0,0,0,.25),transparent 36%),radial-gradient(circle at 35% 85%,rgba(220,0,30,.4),transparent 40%)}
+nav,header,.project,#about,footer .wrap{background:var(--glass);-webkit-backdrop-filter:blur(16px) saturate(150%);backdrop-filter:blur(16px) saturate(150%);border:1px solid var(--edge);border-radius:1.25rem;box-shadow:inset 0 1px 0 var(--edge),0 12px 32px rgba(0,0,0,.14)}
+nav{margin-top:1rem;padding:.9rem 1.25rem}
+header{margin:1.5rem 0;padding:3.5rem 1.5rem}
+.project{margin-bottom:1rem;padding:1.5rem}
+#about{padding:1.5rem}
+footer{background:none;color:var(--ink);padding:2rem 1.25rem}
+footer .wrap{padding:2rem 1.5rem}
+footer a{color:var(--accent)}
+footer a:focus-visible{outline-color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><strong>Auvinno Laheri</strong><a href="#work">Work</a><a href="#about">Myself</a><a href="#contact">Contacts</a></nav>
+<header>
+<h1>Hi there! You are welcome to visit my personal portfolio. Feel free to visit them!</h1>
+<a class="btn" href="#work">See my work</a>
+</header>
+<section id="work">
+<h2>Selected work</h2>
+<article class="project"><h3>Sports</h3><p>An underground baller, with a handful of trophies and a dream to get big.</p></article>
+<article class="project"><h3>Programming</h3><p>Py backend developer, uncertified. Working since 2019.</p></article>
+<article class="project"><h3>H@cking</h3><p>Ethical H@cker. Working for the good of people. Pretty known back in 2020.</p></article>
+</section>
+<section id="about">
+<h2>Myself</h2>
+<p>Basically a student who loves to ball, does programming sometimes and, in their leisure time, loves to discover bugs. Oh, and this human also loves to travel around the world all alone. Loves their loneliness.</p>
+</section>
+</div>
+<footer id="contact"><div class="wrap">
+<h2>Contacts</h2>
+<p><a href="mailto:theauvinno@gmail.com">Gmail</a><a href="https://www.instagram.com/19auvi/">Instagram</a><a href="https://www.facebook.com/auvi.from.1207">Facebook</a></p>
+</div></footer>
+</body>
+</html>
